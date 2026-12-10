@@ -6,13 +6,12 @@
 </p>
 
 <p align="center">
-  <img height="20" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dcarlos0ff-estrutura-de-dados%26abbreviated%3Dtrue&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Visualiza%C3%A7%C3%B5es&style=for-the-badge&color=000000&labelColor=1f2328&logo=github" alt="Visualizações">
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/stargazers"><img height="20" src="https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?style=for-the-badge&color=000000&labelColor=1f2328&label=STARS&logo=github" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/network/members"><img height="20" src="https://img.shields.io/github/forks/carlos0ff/estrutura_de_dados?style=for-the-badge&color=000000&labelColor=1f2328&label=FORKS&logo=git" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/issues"><img height="20" src="https://img.shields.io/github/issues/carlos0ff/estrutura_de_dados?style=for-the-badge&color=000000&labelColor=1f2328&label=ISSUES&logo=github" alt="Issues"></a>
-  <a href="./LICENSE"><img height="20" src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&style=for-the-badge&color=000000&labelColor=1f2328&logo=opensourceinitiative" alt="Licença: MIT"></a>
-  <img height="20" src="https://img.shields.io/static/v1?label=&message=C%20%C2%B7%20PHP%20%C2%B7%20Java&style=for-the-badge&color=000000&labelColor=1f2328&logo=c" alt="Linguagens: C, PHP e Java">
-  <a href="https://www.linkedin.com/in/edkallenn/"><img height="20" src="https://img.shields.io/static/v1?label=Prof&message=Edkallenn&style=for-the-badge&color=000000&labelColor=1f2328" alt="Professor Edkallenn"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/stargazers"><img height="26" src="https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?style=for-the-badge&color=000000&labelColor=1f2328&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/network/members"><img height="26" src="https://img.shields.io/github/forks/carlos0ff/estrutura_de_dados?style=for-the-badge&color=000000&labelColor=1f2328&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/issues"><img height="26" src="https://img.shields.io/github/issues/carlos0ff/estrutura_de_dados?style=for-the-badge&color=000000&labelColor=1f2328&label=ISSUES&logo=github" alt="Issues"></a>
+  <a href="./LICENSE"><img height="26" src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&style=for-the-badge&color=000000&labelColor=1f2328&logo=opensourceinitiative" alt="Licença: MIT"></a>
+  <img height="26" src="https://img.shields.io/static/v1?label=&message=C%20%C2%B7%20PHP%20%C2%B7%20Java&style=for-the-badge&color=000000&labelColor=1f2328&logo=c" alt="Linguagens: C, PHP e Java">
+  <a href="https://www.linkedin.com/in/edkallenn/"><img height="26" src="https://img.shields.io/static/v1?label=Prof&message=Edkallenn&style=for-the-badge&color=000000&labelColor=1f2328" alt="Professor Edkallenn"></a>
 </p>
 
 
