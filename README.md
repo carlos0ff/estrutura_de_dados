@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <div align="center">
 
 [![Stars](https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?style=for-the-badge&label=STARS&color=yellow&logo=github)](https://github.com/carlos0ff/estrutura_de_dados/stargazers)
@@ -25,51 +24,6 @@ Repositório acadêmico com implementações práticas em linguagem C, desenvolv
   <strong>Estruturas de Dados </strong>, ministrada pelo professor <strong><a href="https://www.linkedin.com/in/edkallenn/" target="_blank">Edkallenn Lima</a></strong>.
 </p>
 
-```bash
-  📁 algoritmos
-  ├── 📁 busca
-  ├── 📁 dividir_conquistar
-  ├── 📁 gulosos
-  ├── 📁 ordenacao
-  ├── 📁 programacao_dinamica
-
-  📁 estruturas_lineares
-  ├── 📁 buffers
-  ├── 📁 filas
-  ├── 📁 listas_encadeadas
-  ├── 📁 outras
-  ├── 📁 pilhas
-  ├── 📁 strings
-  ├── 📁 vetores_matrizes
-
-  📁 estruturas_nao_lineares
-  ├── 📁 arvores
-  ├── 📁 conjuntos_disjuntos
-  ├── 📁 filtragem_indexacao
-  ├── 📁 grafos
-  ├── 📁 tabelas_hash
-  ├── 📁 tries
-
-  📁 image
-  ├── 📁 banner
-  ├── 📁 docs
-
-  📁 projetos_finais
-  ├── 📁 Nova pasta
-  ├── 📁 simulador_memoria_virtual
-  ├── 📁 TAD_AgendamentoConsultas
-  ├── 📁 TADVetorInt
-  └── 📄 README.md
-
-  📁 utilitarios
-  ├── 📁 estruturas_auxiliares
-  ├── 📁 manipulacao_arquivos
-  ├── 📁 testes_benchmarks
-
-  📄 .gitignore  
-  📄 LICENSE  
-  📄 README.md
-```
 <p align="center">
 
 ><strong><a href="https://www.linkedin.com/in/edkallenn/" target="_blank">Edkallenn Lima</a></strong>, além de excelente professor, é também o meu policial e sogrinho favorito
@@ -110,21 +64,3 @@ Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](L
 <p align="center">
   Feito com ❤️ por <a href="https://github.com/carlos0ff">José Carlos</a>
 </p>
-=======
-
-## 🤝 Contribuindo
-Contribuições são bem-vindas! Siga estos passos:
-
-Fork o projeto
-
-Crie uma branch para sua feature ```bash git checkout -b feature/AmazingFeature```
-
-Commit suas mudanças ```bash git commit -m 'Add some AmazingFeature'```
-
-Push para a branch ```bash git push origin feature/AmazingFeature```
-
-Abra um ```bash Pull Request```
-
-## 📝 Licença
-Este projeto está licenciado sob a Licença MIT - veja o arquivo LICENSE para detalhes.
-
