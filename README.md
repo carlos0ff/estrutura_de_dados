@@ -60,8 +60,8 @@ Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](L
 
 ---
 
-## 👨‍💻 Autor
+## Autor 👨‍💻
 
-<p align="center">
-  Feito com ❤️ por <a href="https://github.com/carlos0ff">José Carlos</a>
-</p>
+| [<img src="https://avatars.githubusercontent.com/u/49466705?s=115" width="115" /><br /><sub>@carlos0ff</sub>](https://github.com/carlos0ff) |
+|:-:|
+
