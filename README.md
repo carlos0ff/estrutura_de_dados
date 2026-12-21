@@ -1,66 +1,66 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/estrutura-de-dados-banner-dark.png">
-    <img src="./.github/estrutura-de-dados-banner.png" alt="Estrutura de Dados: listas, pilhas, filas, árvores, grafos e hash em C, PHP e Java">
-  </picture>
+  <img src="./.github/estrutura-de-dados-banner.svg" width="100%" alt="Estrutura de Dados — Listas, árvores e grafos em C, PHP e Java">
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/stargazers"><img height="26" src="https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?style=for-the-badge&color=e3b341&labelColor=1f2328&label=STARS&logo=github" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/network/members"><img height="26" src="https://img.shields.io/github/forks/carlos0ff/estrutura_de_dados?style=for-the-badge&color=2f81f7&labelColor=1f2328&label=FORKS&logo=git" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/issues"><img height="26" src="https://img.shields.io/github/issues/carlos0ff/estrutura_de_dados?style=for-the-badge&color=3fb950&labelColor=1f2328&label=ISSUES&logo=github" alt="Issues"></a>
-  <a href="./LICENSE"><img height="26" src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&style=for-the-badge&color=f0883e&labelColor=1f2328&logo=opensourceinitiative" alt="Licença: MIT"></a>
-  <img height="26" src="https://img.shields.io/static/v1?label=&message=C%20%C2%B7%20PHP%20%C2%B7%20Java&style=for-the-badge&color=A8B9CC&labelColor=1f2328&logo=c" alt="Linguagens: C, PHP e Java">
-  <a href="https://www.linkedin.com/in/edkallenn/"><img height="26" src="https://img.shields.io/static/v1?label=Prof&message=Edkallenn&style=for-the-badge&color=8957E5&labelColor=1f2328" alt="Professor Edkallenn"></a>
-</p>
-
-
-
-Repositório acadêmico com implementações práticas em linguagem C, desenvolvido durante o 4º período da disciplina Estrutura de Dados I & II, do curso de Ciência da Computação, sob orientação do professor Edkallenn Lima.
-
-# 📁 Estrutura do Repositório
-
-<p align="center">
-  Este repositório contém implementações dos principais algoritmos e estruturas de dados abordados na disciplina 
-  <strong>Estruturas de Dados </strong>, ministrada pelo professor <strong><a href="https://www.linkedin.com/in/edkallenn/" target="_blank">Edkallenn Lima</a></strong>.
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?style=for-the-badge&labelColor=1f2328&label=stars&logo=github&logoColor=white&color=e3b341" alt="stars"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/estrutura_de_dados?style=for-the-badge&labelColor=1f2328&label=forks&logo=git&logoColor=F05032&color=2f81f7" alt="forks"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/issues"><img src="https://img.shields.io/github/issues/carlos0ff/estrutura_de_dados?style=for-the-badge&labelColor=1f2328&label=issues&logo=github&logoColor=white&color=3fb950" alt="issues"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&logo=opensourceinitiative&logoColor=42b66b" alt="Licença MIT"></a>
+  <img src="https://img.shields.io/badge/Linguagens-C%20%C2%B7%20PHP%20%C2%B7%20Java-236780?style=for-the-badge&labelColor=1f2328&logo=c" alt="C, PHP e Java">
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C-335d91?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/Java-d97200?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Git-df4127?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+
+<p align="center">
+  <a href="#busca-binária">Busca binária</a> ·
+  <a href="#trilha-de-estudos">Trilha de estudos</a> ·
+  <a href="#contribuições">Contribuições</a> ·
+  <a href="#licença">Licença</a> ·
+  <a href="#autor">Autor</a>
+</p>
+
+Material de estudo das disciplinas **Estrutura de Dados I e II** do 4º período de Ciência da Computação, sob orientação do professor [Edkallenn Lima](https://www.linkedin.com/in/edkallenn/). O repositório reúne exercícios em C, PHP e Java em diferentes etapas de desenvolvimento.
+
+## Busca binária
+
+Comece pelas [notas sobre busca binária](./algoritmos/busca/docs/BinarySearch.md) e compare os arquivos de [C](./algoritmos/busca/c/busca_binaria.c) e [PHP](./algoritmos/busca/php/busca_binaria.php). As funções ainda estão em aberto. O exercício é localizar um valor em um vetor ordenado, descartando metade do intervalo a cada comparação.
+
+Use índices a partir de zero e retorne `-1` quando o valor não estiver presente. Estes são resultados esperados para conferir sua implementação.
+
+| Vetor | Alvo | Resultado |
+| --- | ---: | ---: |
+| `[2, 4, 6, 8, 10]` | 6 | 2 |
+| `[2, 4, 6, 8, 10]` | 2 | 0 |
+| `[2, 4, 6, 8, 10]` | 10 | 4 |
+| `[2, 4, 6, 8, 10]` | 7 | -1 |
+| `[]` | 7 | -1 |
+
+## Trilha de estudos
+
+| Tema | Pergunta para orientar a prática |
+| --- | --- |
+| [Busca](./algoritmos/busca) | Como a ordenação dos dados muda a estratégia de busca? |
+| [Divisão e conquista](./algoritmos/divisao_e_conquista) | Qual é o caso base e como combinar os resultados parciais? |
+| [Algoritmos gulosos](./algoritmos/gulosos) | Quando uma escolha local leva à melhor solução global? |
+| [Ordenação](./algoritmos/ordenacao) | Como o número de comparações varia com a ordem inicial dos dados? |
 
 ><strong><a href="https://www.linkedin.com/in/edkallenn/" target="_blank">Edkallenn Lima</a></strong>, além de excelente professor, é também o meu policial e sogrinho favorito
 
-</p>
+## Contribuições
 
+Faça um fork e crie uma branch para a alteração. No pull request, indique o algoritmo, a linguagem e um caso de teste com a entrada e a saída esperada.
 
----
+## Licença
 
-## 🤝 Contribuições 
-são bem-vindas! Siga estes passos:
+Distribuído sob a licença [MIT](./LICENSE).
 
-- Faça um fork do projeto
-- Crie uma branch
-```bash
-git checkout -b feature/nova-funcionalidade
-```
-- Commit suas mudanças
-```bash
-  git commit -m 'Adiciona nova funcionalidade'
-```
-- Push para a branch
-```bash
- git push origin feature/nova-funcionalidade
-```
-- Abra um Pull Request 
-
----
-
-## 📄 Licença
-
-Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
-
----
-
-## Autor 👨‍💻
+## Autor
 
 | [<img src="https://avatars.githubusercontent.com/u/49466705?s=115" width="115" /><br /><sub>@carlos0ff</sub>](https://github.com/carlos0ff) |
 |:-:|
