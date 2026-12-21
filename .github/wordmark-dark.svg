@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="194" viewBox="0 0 1060 194" role="img" aria-label="Estrutura de Dados">
+<style>
+@media(prefers-reduced-motion:no-preference){
+  .symbol{animation:lift 5s ease-in-out infinite}
+  .accent{animation:glint 5s ease-in-out infinite}
+  @keyframes lift{0%,35%,100%{transform:translateY(0)}15%{transform:translateY(-6px)}}
+  @keyframes glint{0%,16%,52%,100%{fill:#66e4ce}31%{fill:#f1f4ff}}
+}
+</style>
+<g transform="translate(35 47)" stroke-linecap="round" stroke-linejoin="round"><g class="symbol"><path d="M9 83L28 48 50 14 72 48 91 83M28 48L45 83M72 48L61 83" fill="none" stroke="#f1f4ff" stroke-width="6"/><circle cx="9" cy="83" r="7" fill="#66e4ce"/><circle cx="45" cy="83" r="7" fill="#66e4ce"/><circle cx="61" cy="83" r="7" fill="#66e4ce"/><circle cx="91" cy="83" r="7" fill="#66e4ce"/><circle cx="28" cy="48" r="12" fill="#66e4ce"/><circle cx="72" cy="48" r="12" fill="#66e4ce"/><circle cx="50" cy="14" r="12" fill="#66e4ce"/></g></g>
+<text x="158" y="124.52" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="900" letter-spacing="-3" textLength="867" lengthAdjust="spacingAndGlyphs" fill="#f1f4ff">Estrutura de <tspan class="accent" fill="#66e4ce">Dados</tspan></text>
+</svg>

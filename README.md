@@ -1,29 +1,18 @@
 <p align="center">
-  <img src="./.github/estrutura-de-dados-banner.svg" width="100%" alt="Estrutura de Dados — Listas, árvores e grafos em C, PHP e Java">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
+    <img src="./.github/wordmark.svg" width="640" alt="Estrutura de Dados">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?style=for-the-badge&labelColor=1f2328&label=stars&logo=github&logoColor=white&color=e3b341" alt="stars"></a>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/estrutura_de_dados?style=for-the-badge&labelColor=1f2328&label=forks&logo=git&logoColor=F05032&color=2f81f7" alt="forks"></a>
-  <a href="https://github.com/carlos0ff/estrutura_de_dados/issues"><img src="https://img.shields.io/github/issues/carlos0ff/estrutura_de_dados?style=for-the-badge&labelColor=1f2328&label=issues&logo=github&logoColor=white&color=3fb950" alt="issues"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/estrutura_de_dados?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/estrutura_de_dados/issues"><img src="https://img.shields.io/github/issues/carlos0ff/estrutura_de_dados?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&logo=opensourceinitiative&logoColor=42b66b" alt="Licença MIT"></a>
-  <img src="https://img.shields.io/badge/Linguagens-C%20%C2%B7%20PHP%20%C2%B7%20Java-236780?style=for-the-badge&labelColor=1f2328&logo=c" alt="C, PHP e Java">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-335d91?style=for-the-badge&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Java-d97200?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Git-df4127?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
-
-<p align="center">
-  <a href="#busca-binária">Busca binária</a> ·
-  <a href="#trilha-de-estudos">Trilha de estudos</a> ·
-  <a href="#contribuições">Contribuições</a> ·
-  <a href="#licença">Licença</a> ·
-  <a href="#autor">Autor</a>
-</p>
+# Estrutura de Dados
 
 Material de estudo das disciplinas **Estrutura de Dados I e II** do 4º período de Ciência da Computação, sob orientação do professor [Edkallenn Lima](https://www.linkedin.com/in/edkallenn/). O repositório reúne exercícios em C, PHP e Java em diferentes etapas de desenvolvimento.
 
