@@ -1,12 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="640" alt="Estrutura de Dados">
+    <img src="./.github/wordmark.svg" width="640" alt="Estrutura de Dados — Listas, árvores e grafos em C, PHP e Java">
   </picture>
-</p>
-
-<p align="center">
-  Listas, árvores e grafos em C, PHP e Java.
 </p>
 
 <p align="center">
