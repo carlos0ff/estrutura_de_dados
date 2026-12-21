@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title">
+<title id="title">Estrutura de Dados — Listas, árvores e grafos em C, PHP e Java</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".28"><stop stop-color="#071d34"/><stop offset="1" stop-color="#0d4956"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#71f7d9" opacity=".21"/></pattern>
+</defs>
+<style>
+.ring{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.run{stroke-dasharray:24 140;animation:go 4s linear infinite}@keyframes go{0%{stroke-dashoffset:24}28%,100%{stroke-dashoffset:-100}}
+.ring{animation:ping 4s ease-out infinite}
+@keyframes ping{0%{transform:scale(.95);opacity:1}23%,100%{transform:scale(1.78);opacity:0}}
+}
+</style>
+<rect width="1120" height="300" rx="26" fill="url(#bg)"/>
+<rect x="639" y="15" width="464" height="270" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="51" y="150" fill="#fff" font-size="68" font-weight="bold" letter-spacing="-3" textLength="550" lengthAdjust="spacingAndGlyphs">Estrutura de <tspan fill="#71f7d9">Dados</tspan></text>
+<text x="55" y="211" font-size="26" fill="#f2f1fc">Listas, árvores e grafos em C, PHP e Java</text>
+<path d="M877,53L779 140" stroke="#397c98" stroke-width="6"/><path class="run" style="animation-delay:0s" pathLength="100" d="M877,53L779 140" stroke="#77ffe0" stroke-width="6"/><path d="M877,53L975 140" stroke="#397c98" stroke-width="6"/><path class="run" style="animation-delay:0s" pathLength="100" d="M877,53L975 140" stroke="#77ffe0" stroke-width="6"/><path d="M779,140L728 228" stroke="#397c98" stroke-width="6"/><path class="run" style="animation-delay:1s" pathLength="100" d="M779,140L728 228" stroke="#77ffe0" stroke-width="6"/><path d="M779,140L830 228" stroke="#397c98" stroke-width="6"/><path class="run" style="animation-delay:1s" pathLength="100" d="M779,140L830 228" stroke="#77ffe0" stroke-width="6"/><path d="M975,140L924 228" stroke="#397c98" stroke-width="6"/><path class="run" style="animation-delay:1s" pathLength="100" d="M975,140L924 228" stroke="#77ffe0" stroke-width="6"/><path d="M975,140L1026 228" stroke="#397c98" stroke-width="6"/><path class="run" style="animation-delay:1s" pathLength="100" d="M975,140L1026 228" stroke="#77ffe0" stroke-width="6"/><g transform="translate(877 53)"><circle class="ring" style="animation-delay:0s" r="22" stroke="#73ffe7" fill="none" stroke-width="2"/><circle r="22" fill="#6ff4d1"/><text y="8" font-size="23" font-weight="bold" fill="#09273c" text-anchor="middle">8</text></g><g transform="translate(779 140)"><circle class="ring" style="animation-delay:1s" r="22" stroke="#73ffe7" fill="none" stroke-width="2"/><circle r="22" fill="#6ff4d1"/><text y="8" font-size="23" font-weight="bold" fill="#09273c" text-anchor="middle">4</text></g><g transform="translate(975 140)"><circle class="ring" style="animation-delay:1s" r="22" stroke="#73ffe7" fill="none" stroke-width="2"/><circle r="22" fill="#6ff4d1"/><text y="8" font-size="23" font-weight="bold" fill="#09273c" text-anchor="middle">12</text></g><g transform="translate(728 228)"><circle class="ring" style="animation-delay:2s" r="22" stroke="#73ffe7" fill="none" stroke-width="2"/><circle r="22" fill="#85caff"/><text y="8" font-size="23" font-weight="bold" fill="#09273c" text-anchor="middle">2</text></g><g transform="translate(830 228)"><circle class="ring" style="animation-delay:2s" r="22" stroke="#73ffe7" fill="none" stroke-width="2"/><circle r="22" fill="#85caff"/><text y="8" font-size="23" font-weight="bold" fill="#09273c" text-anchor="middle">6</text></g><g transform="translate(924 228)"><circle class="ring" style="animation-delay:2s" r="22" stroke="#73ffe7" fill="none" stroke-width="2"/><circle r="22" fill="#85caff"/><text y="8" font-size="23" font-weight="bold" fill="#09273c" text-anchor="middle">10</text></g><g transform="translate(1026 228)"><circle class="ring" style="animation-delay:2s" r="22" stroke="#73ffe7" fill="none" stroke-width="2"/><circle r="22" fill="#85caff"/><text y="8" font-size="23" font-weight="bold" fill="#09273c" text-anchor="middle">14</text></g>
+</g>
+</svg>
