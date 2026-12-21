@@ -27,6 +27,8 @@
 
 Material de estudo das disciplinas **Estrutura de Dados I e II** do 4º período de Ciência da Computação, sob orientação do professor [Edkallenn Lima](https://www.linkedin.com/in/edkallenn/). O repositório reúne exercícios em C, PHP e Java em diferentes etapas de desenvolvimento.
 
+> **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
+
 ## Busca binária
 
 Comece pelas [notas sobre busca binária](./algoritmos/busca/docs/BinarySearch.md) e compare os arquivos de [C](./algoritmos/busca/c/busca_binaria.c) e [PHP](./algoritmos/busca/php/busca_binaria.php). As funções ainda estão em aberto. O exercício é localizar um valor em um vetor ordenado, descartando metade do intervalo a cada comparação.
