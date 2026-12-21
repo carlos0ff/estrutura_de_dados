@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="231" viewBox="0 0 1060 231" role="img" aria-label="Estrutura de Dados — Listas, árvores e grafos em C, PHP e Java">
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="184" viewBox="0 0 1060 184" role="img" aria-label="Estrutura de Dados — Listas, árvores e grafos em C, PHP e Java">
 <style>
 @media(prefers-reduced-motion:no-preference){
   .symbol{animation:lift 5s ease-in-out infinite}
@@ -9,5 +9,5 @@
 </style>
 <g transform="translate(35 47)" stroke-linecap="round" stroke-linejoin="round"><g class="symbol"><path d="M9 83L28 48 50 14 72 48 91 83M28 48L45 83M72 48L61 83" fill="none" stroke="#f1f4ff" stroke-width="6"/><circle cx="9" cy="83" r="7" fill="#66e4ce"/><circle cx="45" cy="83" r="7" fill="#66e4ce"/><circle cx="61" cy="83" r="7" fill="#66e4ce"/><circle cx="91" cy="83" r="7" fill="#66e4ce"/><circle cx="28" cy="48" r="12" fill="#66e4ce"/><circle cx="72" cy="48" r="12" fill="#66e4ce"/><circle cx="50" cy="14" r="12" fill="#66e4ce"/></g></g>
 <text x="158" y="124.52" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="900" letter-spacing="-3" textLength="867" lengthAdjust="spacingAndGlyphs" fill="#f1f4ff">Estrutura de <tspan class="accent" fill="#66e4ce">Dados</tspan></text>
-<text x="41" y="214" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="400" fill="#eff6ff">Listas, árvores e grafos em C, PHP e Java</text>
+<text x="591.5" y="165" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="400" fill="#eff6ff">Listas, árvores e grafos em C, PHP e Java</text>
 </svg>
