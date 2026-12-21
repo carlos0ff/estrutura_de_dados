@@ -6,9 +6,13 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C-395D91?style=for-the-badge&logo=c&logoColor=white" alt="C">
   <a href="https://github.com/carlos0ff/estrutura_de_dados/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/estrutura_de_dados?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/PHP-555F99?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <a href="https://github.com/carlos0ff/estrutura_de_dados/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/estrutura_de_dados?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <img src="https://img.shields.io/badge/Java-B33321?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
   <a href="https://github.com/carlos0ff/estrutura_de_dados/issues"><img src="https://img.shields.io/github/issues/carlos0ff/estrutura_de_dados?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <img src="https://img.shields.io/badge/Git-C53E24?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&logo=opensourceinitiative&logoColor=42b66b" alt="Licença MIT"></a>
 </p>
 
